@@ -1,6 +1,7 @@
 Topics
 ***
 * Remote access with SSH
+* Remote access with HTTPS
 * Create solo VM
 * Add, Change, Remove compute for solo VM
 * Add, Change, Remove storage for solo VM
