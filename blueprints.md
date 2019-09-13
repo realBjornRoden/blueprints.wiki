@@ -1,4 +1,15 @@
-Welcome to the blueprints wiki!
+Actions
 ***
-
+* Remote access with SSH
+* Create solo VM
+* Add, Change, Remove compute for solo VM
+* Add, Change, Remove storage for solo VM
+* Add, Change, Remove network for solo VM
+* Add, Change, Remove access for solo VM
+* Create persistent shared storage independent from VMs
+* Create n-tier VPC design with all resources
+* Create n-tier VPC implementation with all resources
+* Create VPN between Cloud vendor solo VMs
+* Create configuration and utilization monitoring and alerting policies
+* ...
 
